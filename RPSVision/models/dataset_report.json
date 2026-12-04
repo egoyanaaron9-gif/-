@@ -1,0 +1,9 @@
+{
+  "source": "https://www.kaggle.com/datasets/drgfreeman/rockpaperscissors",
+  "total_images": 2188,
+  "class_counts": {
+    "paper": 712,
+    "rock": 726,
+    "scissors": 750
+  }
+}
